@@ -1,0 +1,15 @@
+// This is code is to on/off a buzzer
+
+int BuzzerPin =10;
+void setup() {
+
+  pinMode(BuzzerPin, OUTPUT);
+}
+
+
+void loop() {
+  digitalWrite(BuzzerPin, HIGH);
+  delay(1000);           
+  digitalWrite(BuzzerPin, LOW); 
+  delay(1000);           
+}

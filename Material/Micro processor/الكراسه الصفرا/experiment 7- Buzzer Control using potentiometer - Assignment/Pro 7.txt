@@ -1,0 +1,21 @@
+int sensorPin = A0;   
+int buzzerPin = 9;    
+
+void setup() {
+  pinMode(buzzerPin, OUTPUT);
+  Serial.begin(9600); 
+}
+
+void loop() {
+  int sensorValue = analogRead(sensorPin); 
+
+  digitalWrite(buzzerPin, HIGH); 
+  
+  delay(sensorValue); 
+
+  digitalWrite(buzzerPin, LOW);
+  
+  delay(500); 
+  
+  Serial.println(sensorValue); 
+}

@@ -1,0 +1,1 @@
+By using an Arduino development board, implement a circuit and write a code to control the on duration of an buzzer by using a potentiomenter.

@@ -1,0 +1,34 @@
+
+int R=4;
+
+int G=2;
+
+int B=3;
+
+
+void setup()
+
+{
+
+pinMode(R, OUTPUT);
+
+pinMode(G, OUTPUT);
+
+pinMode(B, OUTPUT);
+  
+}
+
+
+
+void loop()
+{
+
+       
+digitalWrite(R,HIGH);
+
+digitalWrite(G,LOW);
+
+digitalWrite(B,HIGH);
+
+}
+
